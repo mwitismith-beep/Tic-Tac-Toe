@@ -1,0 +1,272 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EDE8DF;
+    color: #292724;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin: 25px 0;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #795548;
+}
+
+/* Main game container */
+.game-container {
+    max-width: 540px;
+    margin: auto;
+    padding: 30px;
+    background-color: #F8F5F0;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    padding: 12px 18px;
+    border: 1px solid #D8CEC0;
+    border-radius: 8px;
+    background-color: #795548;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #604338;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #68755B;
+    outline-offset: 4px;
+}
+
+/* Game mode */
+.game-mode {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.game-mode button {
+    margin: 4px;
+}
+
+.game-mode button.active {
+    background-color: #292724;
+}
+
+/* Player customization */
+.player-setup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    background-color: #EDE8DF;
+    border: 1px solid #D8CEC0;
+    border-radius: 8px;
+    color: #292724;
+    font-size: 16px;
+}
+
+#start {
+    width: 100%;
+}
+
+/* Game status */
+#status {
+    text-align: center;
+    font-weight: bold;
+    margin: 25px 0 15px;
+}
+
+/* Game board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 360px;
+    margin: 0 auto 25px;
+}
+
+.cell {
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 0;
+    background-color: #EDE8DF;
+    border: 2px solid #D8CEC0;
+    border-radius: 12px;
+    font-size: 48px;
+    font-weight: bold;
+    color: #795548;
+}
+
+.cell:hover {
+    background-color: #D8CEC0;
+}
+
+.cell.player-one {
+    color: #795548;
+}
+
+.cell.player-two {
+    color: #68755B;
+}
+
+.cell:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.cell.winning {
+    background-color: #68755B;
+    color: white;
+}
+
+/* Game controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#forfeit {
+    background-color: #954C43;
+}
+
+/* Statistics */
+.statistics {
+    border-top: 1px solid #D8CEC0;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.scoreboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.scoreboard div {
+    background-color: #EDE8DF;
+    border-radius: 10px;
+    padding: 15px 8px;
+}
+
+.scoreboard span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #795548;
+}
+
+#streak,
+#difficulty {
+    font-weight: bold;
+}
+
+/* Match history */
+.history {
+    border-top: 1px solid #D8CEC0;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.history ul {
+    list-style: none;
+}
+
+.history li {
+    padding: 10px;
+    margin-bottom: 6px;
+    background-color: #EDE8DF;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #795548;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .game-container {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .player-setup {
+        gap: 10px;
+    }
+
+    .cell {
+        font-size: 36px;
+    }
+
+    .controls button {
+        flex: 1;
+        padding: 10px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none;
+        animation: none;
+    }
+}
