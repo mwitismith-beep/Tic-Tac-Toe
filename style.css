@@ -270,3 +270,424 @@ footer {
         animation: none;
     }
 }
+/* Polished wooden theme */
+
+body {
+    background-color: #54301C;
+    background-image:
+        repeating-linear-gradient(
+            3deg,
+            transparent 0px,
+            rgba(45, 20, 5, 0.15) 2px,
+            transparent 5px,
+            rgba(255, 200, 130, 0.06) 12px,
+            transparent 20px
+        ),
+        linear-gradient(
+            120deg,
+            #422414,
+            #966039,
+            #60351E,
+            #AD7545,
+            #422414
+        );
+
+    color: #392315;
+}
+
+/* Header */
+
+header h1 {
+    color: #F5E4C9;
+    text-shadow: 2px 3px 5px #291509;
+}
+
+header p {
+    color: #E9CCA6;
+}
+
+/* Wooden game container */
+
+.game-container {
+    background: linear-gradient(
+        135deg,
+        #F1DCB9,
+        #D7B080,
+        #E8C99D
+    );
+
+    border: 3px solid #926039;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.4),
+        inset 0 1px 5px rgba(255, 255, 255, 0.5);
+}
+
+/* Polished wooden buttons */
+
+button {
+    background: linear-gradient(
+        145deg,
+        #996039,
+        #54301C
+    );
+
+    color: #FFF3DC;
+    border: 1px solid #60351E;
+
+    box-shadow:
+        0 3px 5px rgba(0, 0, 0, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(145deg, #AE794B, #704021);
+}
+
+.game-mode button.active {
+    background: #392315;
+}
+
+button:disabled:not(.cell) {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Player inputs */
+
+input,
+select {
+    background-color: #F4E2C4;
+    border-color: #B58B5C;
+    color: #392315;
+}
+
+/* Wooden board frame */
+
+.board {
+    padding: 14px;
+    gap: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #5B3019,
+        #8D5730,
+        #422414
+    );
+
+    border: 3px solid #704021;
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 15px rgba(0, 0, 0, 0.3),
+        inset 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* Carved wooden squares */
+
+.cell {
+    background:
+        repeating-linear-gradient(
+            5deg,
+            transparent 0px,
+            rgba(92, 45, 15, 0.12) 2px,
+            transparent 5px,
+            transparent 11px
+        ),
+        linear-gradient(
+            145deg,
+            #E6BE85,
+            #C38B50,
+            #D6A76C
+        );
+
+    border: 2px solid #A4713E;
+    border-radius: 8px;
+
+    box-shadow:
+        inset 2px 2px 5px rgba(255, 255, 255, 0.35),
+        inset -3px -3px 6px rgba(65, 30, 10, 0.25),
+        0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.cell:not(:disabled):hover {
+    background: linear-gradient(145deg, #F0CE98, #D6A76C);
+}
+
+.cell:disabled:hover {
+    cursor: default;
+}
+
+/* Player symbols */
+
+.cell.player-one {
+    color: #492515;
+    text-shadow: 1px 2px 2px rgba(255, 255, 255, 0.3);
+}
+
+.cell.player-two {
+    color: #26452E;
+    text-shadow: 1px 2px 2px rgba(255, 255, 255, 0.3);
+}
+
+/* Winning squares */
+
+.cell.winning,
+.cell.winning:hover {
+    background: linear-gradient(145deg, #47684C, #29432E);
+    color: #FFF3DC;
+    border-color: #29432E;
+}
+
+/* Statistics and match history */
+
+.statistics,
+.history {
+    border-color: #B58B5C;
+}
+
+.scoreboard div,
+.history li {
+    background: #F1DBB8;
+    border: 1px solid #B58B5C;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.scoreboard span {
+    color: #60351E;
+}
+
+#forfeit {
+    background: linear-gradient(145deg, #A0523D, #713323);
+}
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #26452E;
+    outline-offset: 4px;
+}
+
+/* Footer */
+
+footer {
+    color: #F1DCB9;
+}
+/* Real wooden background */
+body {
+    background-image:
+        linear-gradient(
+            rgba(30, 15, 5, 0.35),
+            rgba(30, 15, 5, 0.35)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Polished wooden container */
+.game-container {
+    background-image:
+        linear-gradient(
+            rgba(255, 220, 170, 0.88),
+            rgba(220, 170, 110, 0.88)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: cover;
+}
+
+/* Wooden board frame */
+.board {
+    background-image:
+        linear-gradient(
+            rgba(45, 20, 5, 0.45),
+            rgba(45, 20, 5, 0.65)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: cover;
+}
+
+/* Polished wooden squares */
+.cell {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 225, 170, 0.65),
+            rgba(190, 125, 60, 0.45)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: 300px;
+}
+
+.cell:nth-child(even) {
+    background-position: center;
+}
+
+.cell:not(:disabled):hover {
+    background-image:
+        linear-gradient(
+            rgba(255, 230, 180, 0.8),
+            rgba(255, 210, 140, 0.6)
+        ),
+        url("assets/wood.jpg");
+}
+
+/* Raised playing symbols */
+.cell.player-one,
+.cell.player-two {
+    text-shadow:
+        1px 1px 0 #E8C79B,
+        2px 3px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Winning squares */
+.cell.winning,
+.cell.winning:hover {
+    background: linear-gradient(
+        145deg,
+        #47684C,
+        #29432E
+    );
+
+    color: #FFF3DC;
+}
+/* Enhance natural wood grain */
+body {
+    background-image:
+        linear-gradient(
+            rgba(30, 15, 5, 0.15),
+            rgba(30, 15, 5, 0.20)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: cover;
+}
+
+.game-container {
+    background-image:
+        linear-gradient(
+            rgba(255, 220, 170, 0.78),
+            rgba(220, 170, 110, 0.78)
+        ),
+        url("assets/wood.jpg");
+}
+
+/* Dark polished wooden frame */
+.board {
+    background-image:
+        linear-gradient(
+            rgba(45, 20, 5, 0.15),
+            rgba(45, 20, 5, 0.25)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: cover;
+}
+
+/* Natural wooden tiles */
+.cell {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 225, 170, 0.25),
+            rgba(190, 125, 60, 0.15)
+        ),
+        url("assets/wood.jpg");
+
+    background-size: 220px;
+
+    border: 2px solid #9C6B39;
+
+    box-shadow:
+        inset 2px 2px 4px rgba(255, 255, 255, 0.4),
+        inset -3px -3px 5px rgba(0, 0, 0, 0.3),
+        0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+.cell.player-one {
+    color: #FFF0D5;
+    text-shadow: 2px 3px 4px #291509;
+}
+
+.cell.player-two {
+    color: #FFE09B;
+    text-shadow: 2px 3px 4px #291509;
+}
+
+.cell.winning {
+    background: linear-gradient(145deg, #47684C, #29432E);
+    color: #FFF3DC;
+}
+/* Preserve wooden texture when hovering */
+.cell:not(:disabled):hover {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 225, 170, 0.40),
+            rgba(190, 125, 60, 0.20)
+        ),
+        url("assets/wood.jpg");
+
+    transform: translateY(-2px);
+}
+
+/* Physical button pressing effect */
+.cell:not(:disabled):active {
+    transform: translateY(2px);
+
+    box-shadow:
+        inset 2px 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.cell:disabled:not(.winning):hover {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 225, 170, 0.25),
+            rgba(190, 125, 60, 0.15)
+        ),
+        url("assets/wood.jpg");
+}
+/* Winning tile animation */
+.cell.winning {
+    animation: winningGlow 0.8s ease-in-out 3;
+}
+
+@keyframes winningGlow {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 18px rgba(255, 215, 100, 0.8);
+    }
+}
+
+/* Sound control */
+#sound-toggle {
+    background: linear-gradient(145deg, #596B43, #34452B);
+}
+
+#sound-toggle[aria-pressed="true"] {
+    border: 2px solid #E6C27A;
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+    .cell.winning {
+        animation: none;
+    }
+
+    .cell {
+        transform: none !important;
+    }
+}
